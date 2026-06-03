@@ -1,0 +1,6 @@
+{
+  "name": "StudyMate AI",
+  "description": "Advanced AI-powered Study Assistant designed to help students learn faster. Upload documents, generate comprehensive summaries, practice with automated quizzes and flashcards, create custom study schedules, and resolve doubts with step-by-step explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
